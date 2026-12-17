@@ -127,7 +127,7 @@
 				}
 			},
 			"extension-key": "warming",
-			"version": "5.3.4-dev",
+			"version": "5.3.7-dev",
 			"web-dir": ".Build/web",
 			"vendor-libraries": {
 				"root-path": "Resources/Private/Libs",

@@ -1,8 +1,8 @@
-# Warming 5.3.4 – lokaler Guzzle-8-Kompatibilitätspatch
+# Warming 5.3.7-dev – lokaler Guzzle-8-Kompatibilitätspatch
 
 Ziel: klassische TYPO3-Installationen der Reihen 13.4 und 14.3, insbesondere ab
 13.4.36 bzw. 14.3.8. Kein offizielles Release des Extension-Autors.
-Die Versionsnummer 5.3.4 bleibt bewusst erhalten; dieses Dokument kennzeichnet
+Die Version 5.3.7-dev basiert auf 5.3.7 und kennzeichnet zusammen mit diesem Dokument
 den lokal gepatchten Stand. Keine Zusage für zukünftige TYPO3-Hauptversionen.
 
 ## Grundlage
