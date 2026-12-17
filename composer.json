@@ -53,6 +53,7 @@
 		"codeception/module-webdriver": "^4.0.3",
 		"eliashaeussler/php-cs-fixer-config": "^3.1",
 		"eliashaeussler/phpstan-config": "^4.0",
+		"eliashaeussler/rector-config": "^4.0",
 		"eliashaeussler/transient-logger": "^2.0",
 		"eliashaeussler/typo3-codeception-helper": "^2.0",
 		"eliashaeussler/typo3-vendor-bundler": "^4.1.2",
@@ -87,8 +88,13 @@
 	},
 	"autoload": {
 		"psr-4": {
-			"EliasHaeussler\\Typo3Warming\\": "Classes/"
-		}
+			"EliasHaeussler\\Typo3Warming\\": ["Classes"],
+			"Http\\Discovery\\": ["Resources/Private/Libs/vendor/php-http/discovery/src"],
+			"EliasHaeussler\\SSE\\": ["Resources/Private/Libs/vendor/eliashaeussler/sse/src"],
+			"EliasHaeussler\\CacheWarmup\\": ["Resources/Private/Libs/vendor/eliashaeussler/cache-warmup/src"],
+			"CuyZ\\Valinor\\": ["Resources/Private/Libs/vendor/cuyz/valinor/src"]
+		},
+		"files": ["Resources/Private/Libs/vendor/cuyz/valinor/src/Compiler/node-functions.php"]
 	},
 	"autoload-dev": {
 		"psr-4": {
@@ -113,11 +119,20 @@
 	"extra": {
 		"typo3/cms": {
 			"Package": {
-				"providesPackages": {}
+				"providesPackages": {
+					"cuyz/valinor": "",
+					"eliashaeussler/cache-warmup": "",
+					"eliashaeussler/sse": "",
+					"php-http/discovery": ""
+				}
 			},
 			"extension-key": "warming",
-			"version": "5.3.7",
-			"web-dir": ".Build/web"
+			"version": "5.3.4-dev",
+			"web-dir": ".Build/web",
+			"vendor-libraries": {
+				"root-path": "Resources/Private/Libs",
+				"sbom-file": "Resources/Private/Libs/sbom.json"
+			}
 		},
 		"version-bumper": {
 			"config-file": "Build/release/version-bumper.yaml"
